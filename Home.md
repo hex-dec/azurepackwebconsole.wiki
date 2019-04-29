@@ -3,9 +3,10 @@ powershell -
 Install-WindowsFeature Web-WebServer,Web-Filtering,Web-Health,Web-Common-Http,Web-Performance,Web-App-Dev,Web-Asp-Net45,Web-WebSockets,Web-ISAPI-Ext,Web-Net-Ext45,Web-ISAPI-Filter -IncludeManagementTools
 
 # Create AD Account for VMM and SPF connect.
-### 1.Create new UserRole in VMM "Read Only Administrator". Add the AD Acount to this role.
-2.Add the AD Account to local group in VMM server "Remote Management Users"
-3.Add the AD Account to "SPF VMM Group" (Service Provider Foundation). To AD group or to local SPF group.
+* Create new UserRole in VMM "Read Only Administrator". Add the AD Acount to this role.
+* Add the AD Account to local group in VMM server "Remote Management Users"
+* Add the AD Account to "SPF VMM Group" (Service Provider Foundation). To AD group or to local SPF group.
+
 
 # Create 2 application pools. First for VMMHelper and second for WEBConsole Site.
 Set "Identity" for VMMHelper apppool to AD Account, that was created later.
