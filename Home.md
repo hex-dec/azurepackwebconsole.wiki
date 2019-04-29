@@ -1,5 +1,5 @@
 # Install IIS on server. You can use your RD Gateway server or use new.
-powershell -
+* powershell -
 Install-WindowsFeature Web-WebServer,Web-Filtering,Web-Health,Web-Common-Http,Web-Performance,Web-App-Dev,Web-Asp-Net45,Web-WebSockets,Web-ISAPI-Ext,Web-Net-Ext45,Web-ISAPI-Filter -IncludeManagementTools
 
 # Create AD Account for VMM and SPF connect.
@@ -9,6 +9,6 @@ Install-WindowsFeature Web-WebServer,Web-Filtering,Web-Health,Web-Common-Http,We
 
 
 # Create 2 application pools. First for VMMHelper and second for WEBConsole Site.
-Set "Identity" for VMMHelper apppool to AD Account, that was created later.
-Create 2 new site for VMMHelper and WEBConsole site.
+* Set "Identity" for VMMHelper apppool to AD Account, that was created later.
+* Create 2 new site for VMMHelper and WEBConsole site.
 //// later tomorrow, i want to sleep )
