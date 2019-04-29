@@ -1,6 +1,6 @@
 # Install IIS on server. You can use your RD Gateway server or use new.
 * powershell -
-Install-WindowsFeature Web-WebServer,Web-Filtering,Web-Health,Web-Common-Http,Web-Performance,Web-App-Dev,Web-Asp-Net45,Web-WebSockets,Web-ISAPI-Ext,Web-Net-Ext45,Web-ISAPI-Filter -IncludeManagementTools
+* Install-WindowsFeature Web-WebServer,Web-Filtering,Web-Health,Web-Common-Http,Web-Performance,Web-App-Dev,Web-Asp-Net45,Web-WebSockets,Web-ISAPI-Ext,Web-Net-Ext45,Web-ISAPI-Filter -IncludeManagementTools
 
 # Create AD Account for VMM and SPF connect.
 * Create new UserRole in VMM "Read Only Administrator". Add the AD Acount to this role.
